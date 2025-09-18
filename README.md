@@ -1,73 +1,82 @@
-# Welcome to your Lovable project
+# QuizQuest Pro
 
-## Project info
+A modern, interactive quiz application built with React and TypeScript. Test your knowledge across various topics with an engaging user interface.
 
-**URL**: https://lovable.dev/projects/cb109a9a-cff8-4f9c-bf45-c5217bdba218
+## Features
 
-## How can I edit this code?
+- **Interactive Quiz Experience**: Start with a welcome screen, answer questions, and view your results
+- **Responsive Design**: Optimized for desktop and mobile devices
+- **Modern UI**: Built with Tailwind CSS and shadcn/ui components
+- **TypeScript**: Type-safe development for better code quality
+- **Fast Development**: Powered by Vite for quick builds and hot reloading
 
-There are several ways of editing your application.
+## Technologies Used
 
-**Use Lovable**
+- **Frontend Framework**: React 18
+- **Build Tool**: Vite
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **UI Components**: shadcn/ui
+- **Package Manager**: npm / bun
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/cb109a9a-cff8-4f9c-bf45-c5217bdba218) and start prompting.
+## Installation
 
-Changes made via Lovable will be committed automatically to this repo.
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd quizquest-pro-main
+   ```
 
-**Use your preferred IDE**
+2. Install dependencies:
+   ```bash
+   npm install
+   # or
+   bun install
+   ```
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+3. Start the development server:
+   ```bash
+   npm run dev
+   # or
+   bun run dev
+   ```
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+4. Open your browser and navigate to `http://localhost:5173`
 
-Follow these steps:
+## Usage
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+1. Launch the application
+2. Click "Start Quiz" on the welcome screen
+3. Answer the questions by selecting your choices
+4. View your results at the end of the quiz
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Project Structure
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+src/
+├── components/
+│   ├── QuizApp.tsx          # Main quiz application component
+│   ├── QuizWelcome.tsx      # Welcome screen
+│   ├── QuizGame.tsx         # Quiz gameplay component
+│   ├── QuizResults.tsx      # Results display
+│   └── ui/                  # Reusable UI components
+├── data/
+│   └── questions.ts         # Quiz questions data
+├── hooks/                   # Custom React hooks
+├── lib/
+│   └── utils.ts             # Utility functions
+├── pages/                   # Page components
+└── types/                   # TypeScript type definitions
 ```
 
-**Edit a file directly in GitHub**
+## Contributing
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-**Use GitHub Codespaces**
+## License
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/cb109a9a-cff8-4f9c-bf45-c5217bdba218) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
